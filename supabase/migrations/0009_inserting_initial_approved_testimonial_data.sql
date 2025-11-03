@@ -1,0 +1,11 @@
+INSERT INTO public.testimonials (name, title, quote, rating, video_url, is_approved)
+VALUES
+('Alex R.', 'Full-Time Trader', 'Forex Academy transformed my approach to risk management. The advanced technical analysis course is worth every penny. Highly recommended for serious traders! The depth of knowledge provided here is unparalleled in the online trading education space.', 5, 'https://www.youtube.com/watch?v=dQw4w9WgXcQ', TRUE),
+('Sarah M.', 'Beginner Investor', 'I started with zero knowledge, and the Fundamentals course made everything clear and actionable. The community support is fantastic. I feel much more confident placing my first trades now.', 5, NULL, TRUE),
+('David L.', 'Swing Trader', 'The focus on trading psychology was a game-changer. It helped me overcome emotional trading and stick to my plan consistently. This is the missing piece most courses ignore.', 4, 'https://www.youtube.com/watch?v=dQw4w9WgXcQ', TRUE),
+('Priya K.', 'Part-Time Trader', 'Excellent content quality and structure. The video lessons are concise and easy to follow, even with a busy schedule. I appreciate the clear, step-by-step approach.', 5, NULL, TRUE),
+('Mark T.', 'Retired Professional', 'Finally, a course that cuts through the noise. The risk management module alone saved me from several costly mistakes. Highly professional and practical.', 5, 'https://www.youtube.com/watch?v=dQw4w9WgXcQ', TRUE),
+('Jessica B.', 'Student', 'Affordable and incredibly detailed. The live Q&A sessions are invaluable for clarifying complex topics. Best investment I''ve made in my financial education.', 5, NULL, TRUE),
+('Omar H.', 'Day Trader', 'The platform is clean, and the lessons are structured perfectly. I saw a noticeable improvement in my trade execution within the first month.', 5, 'https://www.youtube.com/watch?v=dQw4w9WgXcQ', TRUE),
+('Chen W.', 'Financial Analyst', 'Even as an experienced analyst, I found the advanced strategy modules insightful. It provided a fresh perspective on market correlation.', 4, NULL, TRUE),
+('Emily J.', 'New Entrepreneur', 'Learning Forex was intimidating, but Forex Academy made it accessible. The support team is quick and helpful. Five stars!', 5, 'https://www.youtube.com/watch?v=dQw4w9WgXcQ', TRUE);

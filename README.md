@@ -1,1 +1,1 @@
-# ForexAnuj
+# Welcome to your Dyad app

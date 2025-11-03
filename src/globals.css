@@ -1,0 +1,122 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222.2 84% 4.9%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 84% 4.9%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 84% 4.9%;
+
+    --primary: 222.2 47.4% 11.2%;
+    --primary-foreground: 210 40% 98%;
+
+    --secondary: 210 40% 96.1%;
+    --secondary-foreground: 222.2 47.4% 11.2%;
+
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+
+    --accent: 210 40% 96.1%;
+    --accent-foreground: 222.2 47.4% 11.2%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 222.2 84% 4.9%;
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Base Colors (Dark Charcoal/Black) */
+    --background: 220 10% 3%; /* Deep dark background */
+    --foreground: 40 10% 90%; /* Light text */
+
+    /* Primary Accent (Gold/Yellow) */
+    --primary: 40 90% 55%; /* Vibrant Gold */
+    --primary-foreground: 220 10% 3%; /* Dark text on gold */
+
+    /* Secondary/Muted Colors */
+    --secondary: 220 10% 10%; /* Slightly lighter dark background */
+    --secondary-foreground: 40 10% 90%;
+
+    --muted: 220 10% 10%;
+    --muted-foreground: 215 5% 60%; /* Grayish text */
+
+    --card: 220 10% 8%; /* Dark card background */
+    --card-foreground: 40 10% 90%;
+
+    --popover: 220 10% 8%;
+    --popover-foreground: 40 10% 90%;
+
+    --accent: 40 90% 55%; /* Use primary for accent hover */
+    --accent-foreground: 220 10% 3%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 220 10% 15%;
+    --input: 220 10% 15%;
+    --ring: 40 90% 55%; /* Gold ring focus */
+    
+    --radius: 0.5rem;
+
+    /* Sidebar (Keeping it dark) */
+    --sidebar-background: 220 10% 5%;
+    --sidebar-foreground: 40 10% 90%;
+    --sidebar-primary: 40 90% 55%;
+    --sidebar-primary-foreground: 220 10% 3%;
+    --sidebar-accent: 220 10% 15%;
+    --sidebar-accent-foreground: 40 10% 90%;
+    --sidebar-border: 220 10% 15%;
+    --sidebar-ring: 40 90% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+@layer utilities {
+  @keyframes pulse-subtle {
+    0%, 100% {
+      box-shadow: 0 0 0 0 rgba(0, 136, 204, 0.7);
+    }
+    50% {
+      box-shadow: 0 0 0 8px rgba(0, 136, 204, 0);
+    }
+  }
+  .animate-pulse-subtle {
+    animation: pulse-subtle 2s infinite;
+  }
+}
